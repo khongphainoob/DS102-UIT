@@ -49,6 +49,16 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
   * **Assignment 3**: Cài đặt mô hình Soft-margin SVM bằng NumPy thuần, tối ưu Hinge Loss qua thuật toán Stochastic Gradient Descent (mini-batch SGD) trên bộ dữ liệu ảnh **Chest X-Ray Images (Pneumonia)** resize $512 \times 512$ (Precision: `0.7083`, Recall: `0.9897`, F1-Score: `0.8257`).
   * **Assignment 4**: Triển khai mô hình SVM bằng `sklearn.svm.LinearSVC` trên cùng bộ dữ liệu Chest X-Ray $512 \times 512$ (Precision: `0.7183`, Recall: `0.9872`, F1-Score: `0.8315`) và đối chiếu kết quả giữa hai mô hình.
 
+### Tuần 5: K-means Clustering (`BaiTapTuan5/`)
+* **Lý thuyết (`preliminaries.ipynb`)**:
+  * K-means Clustering và cách tối ưu bằng thuật toán EM (Expectation-Maximization).
+  * Gaussian Mixture Model (GMM) và các công thức E-step, M-step.
+* **Module Python (`Kmean.py`) & Bài tập thực hành (đề bài: `assignments.ipynb`)**:
+  * `Kmean.py`: lớp `Kmeans` cài đặt bằng NumPy (tính khoảng cách bằng `scipy.spatial.distance.cdist`).
+  * **Assignment 1 (2đ)**: 3 cụm Gaussian, mỗi cụm 200 điểm, $\Sigma = I$ (`Assignment1.py`).
+  * **Assignment 2 (2đ)**: 3 cụm chênh lệch kích thước 200 / 200 / 1000 điểm (`Assignment2.py`).
+  * **Assignment 3 (2đ)**: cụm tại $(3, 6)$ có hiệp phương sai $\Sigma_2 = \mathrm{diag}(10, 1)$ (`Assignment3.py`).
+
 
 ---
 
@@ -56,7 +66,7 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
 
 1. **Cài đặt môi trường & thư viện**:
    ```bash
-   pip install requests beautifulsoup4 pandas numpy scikit-learn matplotlib
+   pip install requests beautifulsoup4 pandas numpy scipy scikit-learn matplotlib
    ```
 
 2. **Chạy Bài Tập Tuần 1**:
@@ -76,5 +86,12 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
 5. **Chạy Bài Tập Tuần 4**:
    * Chạy qua terminal: `python BaiTapTuan4/main.py`
    * Hoặc mở Notebook: `BaiTapTuan4/assignments.ipynb` (Soft-margin SVM với SGD & Scikit-Learn trên Chest X-Ray 512x512).
+
+6. **Chạy Bài Tập Tuần 5**:
+   ```bash
+   python BaiTapTuan5/Assignment1.py
+   python BaiTapTuan5/Assignment2.py
+   python BaiTapTuan5/Assignment3.py
+   ```
 
 
