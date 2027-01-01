@@ -59,6 +59,16 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
   * **Assignment 2 (2đ)**: 3 cụm chênh lệch kích thước 200 / 200 / 1000 điểm (`Assignment2.py`).
   * **Assignment 3 (2đ)**: cụm tại $(3, 6)$ có hiệp phương sai $\Sigma_2 = \mathrm{diag}(10, 1)$ (`Assignment3.py`).
 
+### Tuần 6: Principal Component Analysis (PCA) (`BaiTapTuan6/`)
+* **Lý thuyết (`preliminaries.ipynb`)**:
+  * PCA theo hướng cực đại phương sai và cực tiểu sai số tái tạo.
+  * Probabilistic PCA (PPCA).
+* **Module Python (`data.py`, `pca.py`, `main.py`) & Bài tập thực hành (`PCA.ipynb`, đề bài: `assignment.ipynb`)**:
+  * Dữ liệu: bộ ảnh khuôn mặt **Yale** (15 người, 165 ảnh $116 \times 98$, lưu ở `yalefaces/`). Bỏ 9 ảnh trùng trong bộ gốc còn 156 ảnh, mỗi người lấy ngẫu nhiên 3 ảnh làm test (111 train / 45 test).
+  * **Assignment 1 (4đ)**: Cài đặt PCA bằng NumPy (`pca.py`), giải trị riêng trên ma trận $N \times N$ thay cho ma trận hiệp phương sai $D \times D$.
+  * **Assignment 2 (4đ)**: Xấp xỉ không gian chính 20 chiều (giữ khoảng 84% phương sai) và vẽ 20 vector cơ sở (eigenfaces).
+  * **Assignment 3 (2đ)**: Nhận diện người bằng ảnh train gần nhất trong không gian PCA. Accuracy `0.7333` (33/45), trung bình 20 lần chia ngẫu nhiên là `0.7711`.
+
 
 ---
 
@@ -93,5 +103,9 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
    python BaiTapTuan5/Assignment2.py
    python BaiTapTuan5/Assignment3.py
    ```
+
+7. **Chạy Bài Tập Tuần 6**:
+   * Chạy qua terminal: `python BaiTapTuan6/main.py`
+   * Hoặc mở Notebook: `BaiTapTuan6/PCA.ipynb`.
 
 
