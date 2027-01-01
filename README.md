@@ -37,8 +37,8 @@ Repository lưu trữ các bài tập thực hành môn **DS102 – Học máy t
   * Góc nhìn Maximum Likelihood (ML) với giả định nhiễu Gaussian và Maximum A Posteriori (MAP) với tiên nghiệm Gaussian dẫn đến chuẩn hóa $L_2$ (Ridge / Weight Decay).
 * **Module Python (`model.py`, `main.py`) & Bài tập thực hành (`assignments.ipynb`)**:
   * **Assignment 1 (3đ)**: Xây dựng lớp `LinearRegressionNumPy` thuần NumPy giải Normal Equation qua nghiệm đóng $\hat{\beta} = (X^T X)^{-1} X^T y$. Huấn luyện và đánh giá trên bộ dữ liệu thực tế **Forest Fires** (517 mẫu), vẽ biểu đồ Scatter Plot $y_{test}$ vs $\hat{y}$.
-  * **Assignment 2 (3đ)**: Chuẩn hóa dữ liệu Z-score ($Mean=0, Var=1$), phân tích tính bất biến hình học của nghiệm đóng OLS và sự cải thiện vượt bậc của chỉ số điều kiện ma trận $\kappa(X^T X)$ (từ $\approx 20,600$ xuống $\approx 22$).
-  * **Assignment 3 (2đ)**: Khử đa cộng tuyến (Collinearity) qua phân tích ma trận tương quan Pearson và bẫy biến giả (Dummy Variable Trap). Loại bỏ đặc trưng tương quan cao (`DC` & `DMC`) giúp ma trận $X^T X$ ổn định và hạn chế nguy cơ thổi phồng phương sai (Variance Inflation).
+  * **Assignment 2 (3đ)**: Chuẩn hóa dữ liệu Z-score ($Mean=0, Var=1$), phân tích tính bất biến hình học của nghiệm đóng OLS và sự cải thiện của chỉ số điều kiện $\kappa(X)$ (tính trên toàn bộ 517 mẫu: từ $\approx 20,600$ xuống $\approx 22$).
+  * **Assignment 3 (2đ)**: Khử đa cộng tuyến (Collinearity) qua phân tích ma trận tương quan Pearson và bẫy biến giả (Dummy Variable Trap). Loại bỏ `DC` (tương quan cao với `DMC`) giúp ma trận $X^T X$ ổn định và hạn chế nguy cơ thổi phồng phương sai (Variance Inflation).
   * **Assignment 4 (2đ)**: Cài đặt và đối chiếu với `sklearn.linear_model.LinearRegression`. Độ lệch giữa nghiệm tự viết bằng NumPy và Scikit-Learn đạt mức $< 10^{-8}$, chứng minh tính chính xác tuyệt đối.
 
 ### Tuần 4: Support Vector Machine (SVM) (`BaiTapTuan4/`)
